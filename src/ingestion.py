@@ -29,7 +29,8 @@ def create_vector_store(documents, persist_dir="chroma_db"):
     )
     
     chunks = text_splitter.split_documents(documents)
-    
+    print(f'The total chunks from 2 docs are : {len(chunks)}')
+    print(f"Chunk size: ~{len(chunks[0].page_content)} chars") 
     embeddings = OpenAIEmbeddings()
     
     vector_store = Chroma.from_documents(

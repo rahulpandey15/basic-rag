@@ -43,7 +43,6 @@ Answer: """
     
     prompt = ChatPromptTemplate.from_template(template)
     
-    # Initialize modern LLM (Upgraded to standard gpt-4o-mini for better/cheaper performance)
     llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
     
     # Build the LCEL chain
