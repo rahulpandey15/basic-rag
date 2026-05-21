@@ -7,6 +7,7 @@ from langchain_core.output_parsers import StrOutputParser
 # Ecosystem-specific integration packages
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 from langchain_chroma import Chroma
+from langchain_ollama import ChatOllama
 
 def format_docs(docs):
     """Format retrieved documents"""
@@ -43,7 +44,9 @@ Answer: """
     
     prompt = ChatPromptTemplate.from_template(template)
     
-    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+    llm = ChatOllama(
+        model="llama3.2:3b", temperature=0,
+        num_ctx=16384)
     
     # Build the LCEL chain
     rag_chain = (

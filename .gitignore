@@ -38,5 +38,4 @@ coverage.xml
 *.swp
 
 
-data/*.pdf
 chroma_db

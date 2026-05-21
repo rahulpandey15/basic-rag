@@ -7,3 +7,4 @@ langchain-chroma
 ipykernel
 python-dotenv
 pypdf
+langchain-ollama

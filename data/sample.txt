@@ -1,2 +1,0 @@
-Machine learning is a subset of artificial intelligence that enables systems to learn from data. 
-Key types include supervised learning, unsupervised learning, and reinforcement learning.
